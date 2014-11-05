@@ -4,6 +4,7 @@
 
 * [Signup API](https://github.com/hogodev/api/wiki/Signup-API)
 * [CreatePackage API](https://github.com/hogodev/api/wiki/Create-Package-API)
+* [HistoryAPI](https://github.com/hogodev/api/wiki/History-APIs)
 
 
 ### General error status
