@@ -50,7 +50,8 @@ Success OK
 }
 ```
 
-### 2 GetPackageDistributionHeader API (To get all doucument & recipient in each package)
+### 2 GetPackageDistributionHeader API
+(To get all doucument & recipient in each package)
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionHeader
 ### Post Param example
 
@@ -103,7 +104,8 @@ Success OK
 }
 ```
 
-### 3 GetPackageDistributionDetail API (To get all doucument & recipient in each pakage include status open)
+### 3 GetPackageDistributionDetail API
+(To get all doucument & recipient in each pakage include status open)
 URL:http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionDetail
 ### Post Param example
 
@@ -183,7 +185,8 @@ Success OK
 }
 ```
 
-### 4.4 GetDistributionStatus API (To check open document status by DownloadID)
+### GetDistributionStatus API
+(To check open document status by DownloadID)
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetDistributionStatus
 ### Post Param example
 
