@@ -1,11 +1,11 @@
 ## HoGo REST API
 
 Following is the design philosophy applied to HoGo API.
-1. API protocol must be HTTP or HTTPS
-2. API request parameters must be passed using query string for APIs that require GET
-3. API request parameters must be “application/x-www-form-urlencoded” for APIs that require POST
-4. API response body format must be JSON except when binary data returned
-5. All API response object has following properties
+* API protocol must be HTTP or HTTPS
+* API request parameters must be passed using query string for APIs that require GET
+* API request parameters must be “application/x-www-form-urlencoded” for APIs that require POST
+* API response body format must be JSON except when binary data returned
+* All API response object has following properties
 
 
 ### APIs List
