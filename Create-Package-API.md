@@ -1,0 +1,27 @@
+## Create Package API
+URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreatePackage
+### POST param
+|Name|Data Format|Description|
+|:----|:----|:----|
+|Documents|string(Required) |DocumentIDs separated by ‘,’ |
+|Method| int |default value 1|
+|SessionID|	string |SessionID return from login API|
+|Recipients|	string	|(Required) RecipientIDs separated by ‘,’|
+|Printing	|true, false|	(Optional) Document printable or not, default: false|
+|LocalCopies|	number of 1 - 10	|(Optional) Number of shared by Cloud Library, default:2|
+|Folder	|string ( < 32 bytes)	|(Optional) Document label name in UTF8 encoding, default: empty|
+|DocumentExpiryDate|	“yyyy/mm/dd hh:mm:ss”	|(Optional) Document expiry date after downloaded.|
+
+
+### JSON response
+```json
+{
+  "package_id":"0123456789abcdef0123456789abcdef", "status”:”OK"
+}
+```
+Error
+```json
+{
+  "status":"InputParameterError", "status_desc":""
+}
+```
