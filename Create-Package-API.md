@@ -1,4 +1,3 @@
-## Create Package API
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreatePackage
 ### POST param
 |Name|Data Format|Description|
