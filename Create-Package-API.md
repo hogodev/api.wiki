@@ -15,7 +15,7 @@ URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreatePackage
 ### JSON response
 ```json
 {
-  "package_id":"0123456789abcdef0123456789abcdef", "status”:”OK"
+  "package_id":"0123456789abcdef0123456789abcdef", "status":"OK"
 }
 ```
 Error
