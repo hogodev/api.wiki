@@ -18,27 +18,27 @@ URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreateUser
 Success OK 
 ```json
 {
-  “status”:”OK”
+  "status":"OK"
 }
 ```
 ERROR
 ```json
 {
-  “status”:”UserAlreadyExist”, "status_desc":"There is a user who has same e-mail value"
+  "status":"UserAlreadyExist", "status_desc":"There is a user who has same e-mail value"
 }
 ```
 ```json
 {
-  “status”:”SessionIDNotFound”, "status_desc":""
+  "status":"SessionIDNotFound", "status_desc":""
 }
 ```
 ```json
 {
-  “status”:”SessionExpired”, "status_desc":""
+  "status":"SessionExpired", "status_desc":""
 }
 ```
 ```json
 {
-  “status”:”InputParameterError”, "status_desc":""
+  "status":"InputParameterError", "status_desc":""
 }
 ```
