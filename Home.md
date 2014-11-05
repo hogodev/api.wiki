@@ -2,7 +2,8 @@
 
 ### APIs List
 
-1. [Signup API](https://github.com/hogodev/api/wiki/Signup-API)
+* [Signup API](https://github.com/hogodev/api/wiki/Signup-API)
+* [CreatePackage API](https://github.com/hogodev/api/wiki/Create-Package-API)
 
 
 ### General error status
