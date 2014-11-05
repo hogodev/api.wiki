@@ -2,7 +2,7 @@
 
 ### APIs List
 
-1. Signup
+1. [Signup API](https://github.com/hogodev/api/wiki/Signup-API)
 
 
 ### General error status
