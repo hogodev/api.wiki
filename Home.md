@@ -3,7 +3,6 @@
 ![hogo](https://cloud.githubusercontent.com/assets/1794584/5793094/0ef94504-9f6a-11e4-8b7a-42882857aa20.png)
 
 
-### APIs List
 Following is the design philosophy applied to HoGo API.
 * API protocol must be HTTP or HTTPS
 * API request parameters must be passed using query string for APIs that require GET
