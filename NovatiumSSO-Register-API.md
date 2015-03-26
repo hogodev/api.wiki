@@ -23,6 +23,6 @@ ERROR Status
 Invalid ApiKey
 ```
 {
-  "status":"InputParameterError”, "status_desc":"Invalid Service"
+  "status":"InputParameterError", "status_desc":"Invalid Service"
 }
 ```
