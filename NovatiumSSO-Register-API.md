@@ -31,7 +31,8 @@ Invalid ApiKey
 Password < 6 characters
 ```json
 {
-  "status":"InputParameterError", "status_desc":"Password is too short; less than 6 characters"
+  "status":"InputParameterError",
+  "status_desc":"Password is too short; less than 6 characters"
 }
 ```
 
