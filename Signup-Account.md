@@ -4,8 +4,8 @@ URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreateUser
 
 |Name|Data Format|Description|
 |:----|:----|:----|
-|ServiceID|string | Use fixed value is: hogo  |
-|ServiceKey|string | Use fixed value is: hogo  |
+|ServiceID|string | Please contact HoGo |
+|ServiceKey|string | Please contact HoGo  |
 |EmailAddress|	e-mail address|	(Required) user e-mail address|
 |Password	|string of 6 or more characters	(Required) user password|
 |FirstName|	|string	|(Required) user’s first name|
@@ -24,7 +24,8 @@ Success OK
 ERROR
 ```json
 {
-  "status":"UserAlreadyExist", "status_desc":"There is a user who has same e-mail value"
+  "status":"UserAlreadyExist", 
+  "status_desc":"There is a user who has same e-mail value"
 }
 ```
 ```json
