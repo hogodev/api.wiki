@@ -23,7 +23,8 @@ URL: http://avalanche.hogodoc.com/HoGo/api/v1/novatium/register
 Invalid ApiKey
 ```json
 {
-  "status":"InputParameterError", "status_desc":"Invalid Service"
+  "status":"InputParameterError", 
+  "status_desc":"Invalid Service"
 }
 ```
 
@@ -37,13 +38,15 @@ Password < 6 characters
 Lack of request parameter
 ```json
 {
-  "status":"InputParameterError", "status_desc":"Required input parameters were not found"
+  "status":"InputParameterError",
+  "status_desc":"Required input parameters were not found"
 }
 ```
 
 First name contains speacial character
 ```json
 {
-  "status":"InputParameterError", "status_desc":"FirstName/LastName contains speical characters"
+  "status":"InputParameterError", 
+  "status_desc":"FirstName/LastName contains speical characters"
 }
 ```
