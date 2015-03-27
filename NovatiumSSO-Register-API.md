@@ -2,6 +2,8 @@
 ### Post Param
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/novatium/register
 
+METHOD: POST
+
 |Name|Data Format|Description|
 |:----|:----|:----|
 |ApiKey|string | Please contact HoGo to register ApiKey|
