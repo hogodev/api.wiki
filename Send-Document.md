@@ -19,13 +19,13 @@ METHOD: POST
 ### JSON response
 ```json
 {
-  “package_id”:"0123456789abcdef0123456789abcdef", “status”:”OK”
+  "package_id":"0123456789abcdef0123456789abcdef", "status":"OK"
 }
-```json
-Error
 ```
+Error
+```json
 {
-  “status”:”InputParameterError”, "status_desc":""
+  "status":"InputParameterError", "status_desc":""
 }
 ```
 
@@ -45,12 +45,12 @@ METHOD: POST
 ### JSON response
 ```json
 {
-  “status”:”OK”
+  "status":"OK"
 }
 ```
 Error
 ```json
 {
-  “status”:”InputParameterError”, "status_desc":""
+  "status":"InputParameterError", "status_desc":""
 }
 ```
