@@ -1,4 +1,4 @@
-### 1. Sigup API
+### Login API
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/Login
 
 METHOD: POST
