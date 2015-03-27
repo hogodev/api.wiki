@@ -3,22 +3,15 @@
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetRecipientListDetail 
 
 METHOD: POST
+
 |Name|Data Format|Description|
 |:----|:----|:----|
-|SessionID|String |Authen token response from Login step |
-|DisplayLength| Int |Number of record return (page size for paging, ex 20)|
-|DisplayStart|Int| Start index of record|
-|sEcho| Int | Page number |
-|SearchString| String| (Optional) The key search|
+SessionID|String |Authen token response from Login step |
+DisplayLength| Int |Number of record return (page size for paging, ex 20)|
+DisplayStart|Int| Start index of record|
+sEcho| Int | Page number |
+SearchString| String| (Optional) The key search|
 
-Search AddressBook
-```
-  params.put("SessionID", SessionID);
-  params.put("DisplayLength", 20);// Number of record return
-  params.put("DisplayStart", 0); // Defult 0
-  params.put("sEcho", 0); // Defult 0
-  params.put("SearchString","any text to search");
-```
 ### JSON response
 ```
 {
