@@ -8,10 +8,10 @@ METHOD: POST
 |:----|:----|:----|
 |ApiKey|string | Please contact HoGo to register ApiKey|
 |EmailAddress|	e-mail address|	(Required) user e-mail address|
-|Password	|string of 6 or more characters	(Required) user password, Hash  MD5|
-|FirstName|	|string	|(Required) user’s first name|
-|LastName|	|string	(Required) user’s last name|
-|Company|	string	(Optional) user’s company name|
+|Password	string |of 6 or more characters	(Required) user password, Hash  MD5|
+|FirstName|	string	|(Required) user’s first name|
+|LastName|	string	|(Required) user’s last name|
+|Company|	string	|(Optional) user’s company name|
 
 ### Response example
 #### Success OK status
