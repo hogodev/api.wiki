@@ -1,4 +1,4 @@
-## Send Document APIs 
+## Register document license to recipients by Package
 ## 1. Create Package API
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreatePackage
 
@@ -29,6 +29,7 @@ Error
 }
 ```
 
+## Send email notification
 ## 2. SendPackageNotice API (for send email notification)
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/SendPackageNotice
 
