@@ -120,6 +120,7 @@ Success OK
 
 ### 2. GetDistributionStatus API
 To check open document status by DownloadID
+
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetDistributionStatus
 
 Method: POST
@@ -133,5 +134,8 @@ DownloadID	|string	|be_download_id from GetPackageDistributionDetail API|
 ### Response example
 Success OK 
 ```json
-{"status": "OK","open":" false"}
+   {
+     "status": "OK",
+     "open":" false"
+   }
 ```
