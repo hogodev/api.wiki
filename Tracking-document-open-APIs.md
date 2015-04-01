@@ -56,14 +56,54 @@ Success OK
 }
 ```
 
-### 3 GetPackageDistributionDetail API
-(To get all doucument & recipient in each pakage include status open)
+### 2. GetPackageDistributionDetail API
+To get all documents & recipients in each package include open status
 URL:http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionDetail
-### Post Param example
 
-```
-SessionID:e1873cce2cc040768f5d0f48249aebaf
-PackageID:25e19385971b42f28b13209b778f58cb
+Method: POST
+
+### Post Param
+
+|Name|Data Format|Description|
+|:----|:----|:----|
+SessionID	|string	|Token return from Login API|
+PackageID	|string	|PackageID from create Package API|
+
+### Response structure
+
+```json
+{
+  “status”:”OK”,
+  “detail”:{
+    "document_id1":{
+      "recipient_id1":{
+be_download_id: "1dc603b2ebbbafd715e834afd724473e"
+create_date: "2014/06/18 04:54:42"
+id: " anonymous_1dc603b2ebbbafd715e834afd724473e"
+num_of_download: 1
+opened_date: null
+opened_status: 0
+status: 1
+    }, 
+      ....
+    },
+    "document_id2":{
+      "recipient_id2":{
+be_download_id: "8c112f7c659acfc8f0e27904a3c4624d"
+create_date: "2014/06/18 04:56:05"
+id: "anonymous_8c112f7c659acfc8f0e27904a3c4624d"
+num_of_download: 1
+opened_date: "2014/06/18 11:56:55"
+opened_status: 1
+real_id: "e0e868d872b04335841c57445f2f5901"
+status: 1
+}, 
+      ....
+    },
+    ...
+  }
+}
+
 ```
 
 ### Response example
@@ -137,15 +177,18 @@ Success OK
 }
 ```
 
-### GetDistributionStatus API
-(To check open document status by DownloadID)
+### 3. GetDistributionStatus API
+To check open document status by DownloadID
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetDistributionStatus
-### Post Param example
 
-```
-SessionID:e1873cce2cc040768f5d0f48249aebaf
-DownloadID:1ed126551e174dc9b557d323f4d85760
-```
+Method: POST
+### Post Param
+
+|Name|Data Format|Description|
+|:----|:----|:----|
+SessionID	|string	|Token return from Login API|
+DownloadID	|string	|be_download_id from GetPackageDistributionDetail API|
+
 ### Response example
 Success OK 
 ```json
