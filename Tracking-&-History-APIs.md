@@ -2,6 +2,7 @@
 To get all documents & recipients in each package
 
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionHeader
+
 Method: POST
 ### Post Param
 
