@@ -46,7 +46,7 @@ Lack of request parameter
 }
 ```
 
-First name contains speacial character
+First name contains special character
 ```json
 {
   "status":"InputParameterError", 
