@@ -1,65 +1,15 @@
-### The Flow 
-![](https://dl.dropboxusercontent.com/u/60741137/historyapi.png)
+### 1. GetPackageDistributionHeader API
+To get all documents & recipients in each package
 
-### 1 GetAllHistory API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetAllHistory
-
-METHOD: POST
+URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionHeader
+Method: POST
 ### Post Param
 
 |Name|Data Format|Description|
 |:----|:----|:----|
-SessionID|String |Authen token response from Login step |
-DisplayLength| Int |Number of record return (page size for paging, ex 20)|
-DisplayStart|Int| Start index of record|
-sEcho| Int | Page number |
-Type| String| 405,406,407,411,412|
-StartDate| String| Start date: Example format 01/01/1970 00:00:00|
-StopDate| String| To date, ex: 09/21/2014 23:59:59|
+SessionID	|string	|Token return from Login API|
+PackageID	|string	|PackageID from create Package API|
 
-### Response example
-Success OK 
-```json
-{
-    "status": "OK",
-    "history_detail": [
-        {
-            "historyID": "48b1aba9d5454af4955ff5871e48f381",
-            "historyType": 411,
-            "packID": "25e19385971b42f28b13209b778f58cb",
-            "documentName": "TestFileLarge",
-            "recipientName": "New Recipient",
-            "createDate": "2014/09/18 14:19:09",
-            "point": 2,
-            "paymentType": 0,
-            "total": 269
-        },
-        {
-            "historyID": "615b10d0ac4d4561a4eaca87edb6bfe4",
-            "historyType": 411,
-            "packID": "3e2ef3712985458885b94db979d48349",
-            "documentName": "Executive Bloggers2007",
-            "recipientName": "New Recipient",
-            "createDate": "2014/09/16 14:39:16",
-            "point": 2,
-            "paymentType": 0,
-            "total": 269
-        }
-    ],
-    "sEcho": 2,
-    "totalResult": 269
-}
-```
-
-### 2 GetPackageDistributionHeader API
-(To get all doucument & recipient in each package)
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionHeader
-### Post Param example
-
-```
-SessionID:e1873cce2cc040768f5d0f48249aebaf
-PackageID:25e19385971b42f28b13209b778f58cb
-```
 
 ### Response example
 Success OK 
