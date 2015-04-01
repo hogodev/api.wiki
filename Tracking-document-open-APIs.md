@@ -13,6 +13,8 @@ PackageID	|string	|PackageID from create Package API|
 
 ### Response structure
 
+opened_status=1 (Opened), opened_status=0 (Not opened yet)
+
 ```json
 {
   "status":"OK",
