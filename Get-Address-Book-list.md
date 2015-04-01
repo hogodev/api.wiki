@@ -62,16 +62,16 @@ SearchString| String| (Optional) The key search|
 ERROR
 ```
 {
-  “status”:”SessionIDNotFound”, "status_desc":""
+  "status":"SessionIDNotFound", "status_desc":""
 }
 ```
 ```
 {
-  “status”:”SessionExpired”, "status_desc":""
+  "status":"SessionExpired", "status_desc":""
 }
 ```
 ```
 {
-  “status”:”InputParameterError”, "status_desc":""
+  "status":"InputParameterError", "status_desc":""
 }
 ```
