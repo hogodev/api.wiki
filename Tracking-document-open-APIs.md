@@ -19,6 +19,7 @@ PackageID	|string	|PackageID from create Package API|
   "detail":{
     "document_id1":{
       "recipient_id1":{
+          "id": "recipient_id1",
           "status": 1,
           "num_of_download": 2,
           "be_download_id": "425381832db04ef98c9f5ca8162c756f",
@@ -30,6 +31,7 @@ PackageID	|string	|PackageID from create Package API|
     },
     "document_id2":{
       "recipient_id2":{
+          "id": "recipient_id1", 
           "status": 1,
           "num_of_download": 2,
           "be_download_id": "425381832db04ef98c9f5ca8162c756f",
