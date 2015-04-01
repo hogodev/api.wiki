@@ -3,18 +3,19 @@
 
 ### 1 GetAllHistory API
 URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetAllHistory
-### Post Param example
 
-```
-sEcho:2
-displayStart:0
-displayLength:10
-Type:405,406,407,411,412
-StartDate:01/01/1970 00:00:00
-StopDate:09/21/2014 23:59:59
-SessionID:e1873cce2cc040768f5d0f48249aebaf
+METHOD: POST
+### Post Param
 
-```
+|Name|Data Format|Description|
+|:----|:----|:----|
+SessionID|String |Authen token response from Login step |
+DisplayLength| Int |Number of record return (page size for paging, ex 20)|
+DisplayStart|Int| Start index of record|
+sEcho| Int | Page number |
+Type| String| 405,406,407,411,412|
+StartDate| String| Start date: Example format 01/01/1970 00:00:00|
+StopDate| String| To date, ex: 09/21/2014 23:59:59|
 
 ### Response example
 Success OK 
