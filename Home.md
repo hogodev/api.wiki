@@ -17,3 +17,6 @@ Following is the design philosophy applied to HoGo API.
 |SessionIDNotFound|Not found user Session ID or Session ID request not valid|
 |SessionExpired|Session was expired|
 |InputParameterError|Parameter request is not valid|
+
+For more infomation about HoGo please reference at http://www.hogodoc.com <br/>
+If any question regarding to APIs usage and customization support, please get in touch with us at http://www.hogodoc.com/contact-us
