@@ -25,8 +25,8 @@ METHOD: POST
 ##### Package method value description:
 - 1: Direct Send (Support PDF only), register document license and send direct to recipient's Cloud Library, recipient can view document via HoGo Viewer
 - 2: Create Link Support PDF only), create a Link to view document online or download to HoGo Viewer 
-- 3: HoGo Zero specify recipient(Support PDF, Excel, Word, PowerPoint), create a Link with register email license to allow recipient download document directly and open with Adobe Reader and Office
-- 4: HoGo Zero anonymous  recipient, create a Link with to allow anonymous recipient download document directly and open with Adobe Reader and Office. When recipient  download document the link required to register email address.
+- 3: Zero specify recipient(Support PDF, Excel, Word, PowerPoint), create a Link with register email license to allow recipient download document directly and open with Adobe Reader and Office
+- 4: Zero anonymous(Support PDF, Excel, Word, PowerPoint), create a Link with to allow anonymous recipient download document directly and open with Adobe Reader and Office. When recipient  download document the link required to register email address.
  
 
 ### JSON response
