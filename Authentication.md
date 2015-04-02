@@ -1,5 +1,5 @@
 ### Login API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/Login
+URL: https://www.hogodoc.com/HoGo/api/v1/Login
 
 METHOD: POST
 ### Post Param
