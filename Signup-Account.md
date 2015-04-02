@@ -1,5 +1,5 @@
 ### 1. Sigup API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreateUser
+URL:  https://www.hogodoc.com/HoGo/api/v1/CreateUser
 ### Post Param
 
 |Name|Data Format|Description|
