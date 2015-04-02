@@ -41,3 +41,43 @@ Error
   "status":"InputParameterError", "status_desc":""
 }
 ```
+
+### 2. PackageDetail API (Get Link information detail)
+
+URL:  https://www.hogodoc.com/HoGo/api/v1/PackageDetail
+
+Method: POST
+### Post Param
+
+|Name|Data Format|Description|
+|:----|:----|:----|
+SessionID	|string	|Token return from Login API|
+PackageID	|string	|PackageID from create Package API|
+
+### Response example
+Success OK 
+```json
+{
+"status":"OK",
+"detail":{
+"0528abb987da467b947c18b824f873b4":{
+"link_password":"",
+"status":1,
+"link_expiry_date":"9999/12/31 23:59:59",
+"link_url":"https://www.hogodoc.com/HoGo/downloadpdf?PID\u003d0528abb987da467b947c18b824f873b4",
+"local_copies":2,
+"downloaded":1,
+"enable_password":1,
+"editable":0,
+"downloadable":1,
+"folder":"",
+"document_expiry_date":"9999/12/31 23:59:59",
+"printable":0,
+"create_date":"2015/04/02 09:35:17",
+"used_point":1,
+"max_downloads":10,
+"send_method":3
+}
+}
+}
+```
