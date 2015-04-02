@@ -1,6 +1,6 @@
 ## Get Address Book list
 ### Post Param
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetRecipientListDetail 
+URL: https://www.hogodoc.com/HoGo/api/v1/GetRecipientListDetail 
 
 METHOD: POST
 
@@ -19,39 +19,27 @@ SearchString| String| (Optional) The key search|
 "recipient_detail":[
 {
 "id":"e89f0a3b33d44edd860f8af3e6822d0d",
-"first_name":"Vuong",
+"first_name":"John",
 "lastmodify_date":"Apr 12, 2014 10:11:14 PM",
 "create_date":"Apr 12, 2014 10:11:14 PM",
 "status":1,
-"middle_name":"Loan",
-"be_user_id":"Hx93jf2ZyoMt7XbeZ37m2ZNaxmfo0oXO",
+"middle_name":"",
+"be_user_id":"Hx93jf2ZyoMt7XbeZ37m2ZNaxmfo0ocd",
 "company":"",
-"e-mail":"kimloan2708@gmail.com",
-"last_name":"Kim"
+"e-mail":"john.de@gmail.com",
+"last_name":"Deere"
 },
 {
-"id":"a8a19d042dd94fc096e93ef1ad6d2dc1",
-"first_name":"Tran",
-"lastmodify_date":"Mar 28, 2014 11:16:37 PM",
-"create_date":"Mar 28, 2014 11:16:37 PM",
+"id":"e89f0a3b33d44edd860f8af3e6822d0d",
+"first_name":"John",
+"lastmodify_date":"Apr 12, 2014 10:11:14 PM",
+"create_date":"Apr 12, 2014 10:11:14 PM",
 "status":1,
-"middle_name":"Minh",
-"be_user_id":"U2fEqVFbKNblWspAHo3Sraj1ulKyKOgL",
-"company":"TMH",
-"e-mail":"tmhao2005@gmail.com",
-"last_name":"Hao"
-},
-{
-"id":"03d98ecf53444315ad6fa1cd8b5904c0",
-"first_name":"Tran",
-"lastmodify_date":"Mar 27, 2014 8:45:06 PM",
-"create_date":"Mar 27, 2014 8:45:06 PM",
-"status":1,
-"middle_name":" Minh",
-"be_user_id":"WD1EiS3CWS1eO8ovYScXTqYBMirZplR6",
-"company":" KG General Hospital",
-"e-mail":"tmtrung2005@gmail.com",
-"last_name":" Trung"
+"middle_name":"",
+"be_user_id":"Hx93jf2ZyoMt7XbeZ37m2ZNaxmfo0ocd",
+"company":"",
+"e-mail":"john.de@gmail.com",
+"last_name":"Deere"
 }
 ],
 "sEcho":0,
