@@ -1,5 +1,7 @@
 ## Register document license to recipients by Package
 ## 1. Create Package API
+Create a new Package. Once the package is successfully created, it is shared using the specified method. HoGo points are deducted from the user account upon successful creation of a package. For more details on HoGo points, please see the Pricing section on the HoGo web site.
+
 URL:  https://www.hogodoc.com/HoGo/api/v1/CreatePackage
 
 METHOD: POST
@@ -20,6 +22,12 @@ METHOD: POST
 |MaxDownloads|	number of 1 - 999 |(Required) Maximum number of download documents.|
 |Password|	string of 6 or more characters	|(Optional) Password to open link page, default: none|
 
+##### Package method value description:
+- 1: Direct Send (Support PDF only), register document license and send direct to recipient's Cloud Library, recipient can view document via HoGo Viewer
+- 2: Create Link Support PDF only), create a Link to view document online or download to HoGo Viewer 
+- 3: HoGo Zero specify recipient(Support PDF, Excel, Word, PowerPoint), create a Link with register email license to allow recipient download document directly and open with Adobe Reader and Office
+- 4: HoGo Zero anonymous  recipient, create a Link with to allow anonymous recipient download document directly and open with Adobe Reader and Office. When recipient  download document the link required to register email address.
+ 
 
 ### JSON response
 ```json
