@@ -1,5 +1,5 @@
 ### Upload document API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/UploadDocument?SessionID={sessionid}
+URL: https://www.hogodoc.com/HoGo/api/v1/UploadDocument?SessionID={sessionid}
 
 METHOD: POST
 ### Post Param
