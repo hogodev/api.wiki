@@ -1,6 +1,6 @@
 ## Get Document list
 ### Post Param
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetDocumentListDetail
+URL: https://www.hogodoc.com/HoGo/api/v1/GetDocumentListDetail
 
 METHOD: POST
 
