@@ -1,5 +1,5 @@
 ### GetAllHistory API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetAllHistory
+URL: https://www.hogodoc.com/HoGo/api/v1/GetAllHistory
 
 METHOD: POST
 ### Post Param
