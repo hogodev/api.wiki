@@ -1,6 +1,6 @@
 ### 1. GetPackageDistributionDetail API
 To get all documents & recipients in each package include open status
-URL:http://avalanche.hogodoc.com/HoGo/api/v1/GetPackageDistributionDetail
+URL: https://www.hogodoc.com/HoGo/api/v1/GetPackageDistributionDetail
 
 Method: POST
 
@@ -123,7 +123,7 @@ Success OK
 ### 2. GetDistributionStatus API
 To check open document status by DownloadID
 
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/GetDistributionStatus
+URL:  https://www.hogodoc.com/HoGo/api/v1/GetDistributionStatus
 
 Method: POST
 ### Post Param
