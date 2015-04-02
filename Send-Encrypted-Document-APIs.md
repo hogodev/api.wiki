@@ -1,6 +1,6 @@
 ## Register document license to recipients by Package
 ## 1. Create Package API
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/CreatePackage
+URL:  https://www.hogodoc.com/HoGo/api/v1/CreatePackage
 
 METHOD: POST
 ### POST param
@@ -31,7 +31,7 @@ Error
 
 ## Send email notification
 ## 2. SendPackageNotice API (for send email notification)
-URL: http://avalanche.hogodoc.com/HoGo/api/v1/SendPackageNotice
+URL:  https://www.hogodoc.com/HoGo/api/v1/SendPackageNotice
 
 METHOD: POST
 ### POST param
