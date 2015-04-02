@@ -25,3 +25,18 @@ Lack of request parameter
   "status_desc":"Required input parameters were not found"
 }
 ```
+
+Other Status
+```json
+{
+  "status":1,
+  "status_desc":"Document is still waiting for encode"
+}
+```
+
+1.	Obtain a record from EncodeQueue using queue_id
+2.	When the Status is 1, respond that the document is still waiting for encode
+3.	When the Status is  2, respond that the document is still being encoded
+4.	When the Status is 3 (Finish), return DocumentID
+5.	When the Status is 4 (Error) indicate that there was an error
+6.	When the Status is either 3 or 4, remove a record from EncodeQueue
