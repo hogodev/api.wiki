@@ -47,3 +47,18 @@ Success OK
     "totalResult": 269
 }
 ```
+
+##### History Type description 
+|Type|Description|
+|:----|:----|
+|100|Package is created|
+|101|Package is updated|
+|102|Package is deleted|
+|200|Document is added|
+|201|Document is updated|
+|202|Document is deleted|
+|300|Recipient is added|
+|301|Recipient is updated|
+|302|Recipient is deleted|
+
+
