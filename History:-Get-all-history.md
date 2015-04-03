@@ -65,3 +65,22 @@ Success OK
 |402|User is deleted|
 |403|User login|
 |404|User logout|
+|405|User send a package directly|
+|406|User create a link(non downloadable)|
+|407|User create a link(downloadable)|
+|408|User purchased points|
+|409|User acquired free points(initial points)|
+|410|User acquired free points(referral program)|
+|411|User create Link (Specify recipient)|
+|412|User create Link (Anonymous link)|
+|600|HoGo points run out|
+|601|Document is viewed online|
+|602|Document is downloaded|
+|603|Document expired|
+|604|Link expired|
+|605|Link downloaded reached maximum download|
+
+
+
+
+
