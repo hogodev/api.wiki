@@ -1,5 +1,5 @@
-## Register document license to recipients by Package
 ## 1. Create Package API
+Create a Package that register document license to recipients
 URL:  https://www.hogodoc.com/HoGo/api/v1/CreatePackage
 
 METHOD: POST
