@@ -60,5 +60,8 @@ Success OK
 |300|Recipient is added|
 |301|Recipient is updated|
 |302|Recipient is deleted|
-
-
+|400|Recipient is created|
+|401|User info is updated|
+|402|User is deleted|
+|403|User login|
+|404|User logout|
