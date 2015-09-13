@@ -1,6 +1,6 @@
 ## HoGo REST API
 
-![hogo](https://cloud.githubusercontent.com/assets/1794584/5793094/0ef94504-9f6a-11e4-8b7a-42882857aa20.png)
+![hogo](http://nit-software.com/cms/images/HoGoIntroduction/Slide7.PNG)
 
 
 Following is the design philosophy applied to HoGo API.
