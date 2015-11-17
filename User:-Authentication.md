@@ -7,7 +7,7 @@ METHOD: POST
 |Name|Data Format|Description|
 |:----|:----|:----|
 EmailAddress	|string	|(Required)|
-Password	|string	|(Required)|
+Password	|string	|(Required) Password must be hash md5 before post request|
 KeepMeLogin	|boolean	|(Optional) Keep user’s session long term, default: false
 
 
