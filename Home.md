@@ -1,6 +1,6 @@
 ## HoGo REST API
 
-![hogo](http://simplifiedbox.com/nitcms/images/HoGoIntroduction/Slide7.PNG)
+![hogo](https://camo.githubusercontent.com/d4912db33c9cf1e35430017d6466dbca8bf4e089/68747470733a2f2f7777772e686f676f646f632e636f6d2f486f476f2f496d616765732f6c6f676f5f636f6e736f6c655f322e706e67)
 
 
 Following is the design philosophy applied to HoGo API.
