@@ -11,7 +11,7 @@ METHOD: POST
 |Documents|string(Required) |DocumentIDs separated by ‘,’ |
 |Method| int |default value 1|
 |SessionID|	string |Authen Token return from login API|
-|Recipients|	string	|(Required) RecipientIDs separated by ‘,’|
+|Recipients|	string	|(Required) E-mail addresses separated by ‘,’|
 |Printing	|true, false|	(Optional) Document printable or not, default: false|
 |Editable	|true, false|	(Optional) Document editable or not, default: false|
 |LocalCopies|	number of 1 - 10	|(Optional) Number of shared by Cloud Library, default:2|
